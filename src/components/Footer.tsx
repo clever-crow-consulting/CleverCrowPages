@@ -6,7 +6,6 @@ const footerLinks = [
   { to: "/services", label: "Services" },
   { to: "/portfolio", label: "Portfolio" },
   { to: "/about", label: "About" },
-  { to: "/contact", label: "Contact" },
 ];
 
 export default function Footer() {
@@ -57,7 +56,7 @@ export default function Footer() {
             </h2>
             <address className="mt-3 space-y-1 text-sm not-italic text-ink-600 dark:text-ink-300">
               <p>Tampa, Florida</p>
-              <p>Helsinki, Finland</p>
+              <p>Nokia, Finland</p>
               <p className="pt-2">
                 <a
                   href="mailto:hello@clevercrowconsulting.com"

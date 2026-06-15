@@ -1,5 +1,4 @@
 import { useEffect } from "react";
-import Button from "../components/Button";
 
 const values = [
   {
@@ -40,7 +39,7 @@ export default function About() {
           depend on getting the details right.
         </p>
         <p className="mt-4 text-lg text-ink-700 dark:text-ink-200">
-          We work across two time zones — Tampa, Florida and Helsinki, Finland —
+          We work across two time zones — Tampa, Florida and Nokia, Finland —
           which lets us cover more of the day and bring a genuinely
           international perspective to our work. We take on a deliberately small
           number of engagements so each client gets real attention.
@@ -73,12 +72,6 @@ export default function About() {
         </div>
       </div>
 
-      <div className="mt-14 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-        <p className="text-lg text-ink-700 dark:text-ink-200">
-          Want to see whether we are a fit for your project?
-        </p>
-        <Button to="/contact">Contact us</Button>
-      </div>
     </section>
   );
 }

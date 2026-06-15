@@ -2,7 +2,7 @@
 
 Marketing site for Clever Crow Consulting LLC, a data science, data
 engineering, and web development consultancy based in Tampa, Florida and
-Helsinki, Finland.
+Nokia, Finland.
 
 This is a 2026 rebuild that replaces the original 2020 Bootstrap template with a
 modern, accessible, dependency-light stack.
@@ -56,7 +56,6 @@ src/
     Services.tsx        Service offerings
     Portfolio.tsx       Example projects
     About.tsx           Company story
-    Contact.tsx         Plain HTML contact form
     NotFound.tsx        404 fallback
   App.tsx               Layout + routes
   main.tsx              App entry (Router + ThemeProvider)

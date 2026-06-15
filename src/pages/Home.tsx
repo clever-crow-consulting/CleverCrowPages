@@ -48,13 +48,10 @@ export default function Home() {
             We help teams make sense of their data and ship software that lasts.
             From analysis and pipelines to the web apps on top, we build
             practical solutions end to end. Based in Tampa, Florida and
-            Helsinki, Finland.
+            Nokia, Finland.
           </p>
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <Button to="/contact" size="lg">
-              Start a conversation
-            </Button>
-            <Button to="/portfolio" size="lg" variant="outline">
+          <div className="mt-9">
+            <Button to="/portfolio" size="lg">
               See our work
             </Button>
           </div>
